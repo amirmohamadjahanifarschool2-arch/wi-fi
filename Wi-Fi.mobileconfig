@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>AutoJoin</key>
+            <true/>
+            <key>EncryptionType</key>
+            <string>WPA2</string>
+            <key>HIDDEN_NETWORK</key>
+            <false/>
+            <key>PayloadDescription</key>
+            <string>Configures Wi-Fi settings</string>
+            <key>PayloadDisplayName</key>
+            <string>Wi-Fi</string>
+            <key>PayloadIdentifier</key>
+            <string>com.example.wifi.hossein</string>
+            <key>PayloadOrganization</key>
+            <string>WiFi Config</string>
+            <key>PayloadType</key>
+            <string>com.apple.wifi.managed</string>
+            <key>PayloadUUID</key>
+            <string>7A2F7B36-1E92-4E53-A045-9354DD216A32</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>SSID_STR</key>
+            <string>hossein</string>
+            <key>Password</key>
+            <string>jahan5686</string>
+        </dict>
+    </array>
+    <key>PayloadDisplayName</key>
+    <string>Hossein Wi-Fi Config</string>
+    <key>PayloadIdentifier</key>
+    <string>com.example.profile.hosseinwifi</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>F218C13A-4E0B-4E8E-8794-0E6CF81F5D22</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
